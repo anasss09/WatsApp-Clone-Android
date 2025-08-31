@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "338623454879",
+    "firebase_url": "https://neat-root-whatsappclone-default-rtdb.firebaseio.com",
+    "project_id": "neat-root-whatsappclone",
+    "storage_bucket": "neat-root-whatsappclone.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338623454879:android:321fde6cc06a5ee2d58caa",
+        "android_client_info": {
+          "package_name": "com.example.whatsappclone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338623454879-h1iiat8lvdcgpdhv6dhn4bc3nuq1rbkj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.whatsappclone",
+            "certificate_hash": "3d79d6488d892b7dde930bd8cd709526f789d20f"
+          }
+        },
+        {
+          "client_id": "338623454879-h83mr0btppll7uspgbt5l81vprl9u66j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANR9RxSpI9o8M5ltDXFbPzBpiX3JrddGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338623454879-h83mr0btppll7uspgbt5l81vprl9u66j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">VibeVox</string>
+    <string name="default_web_client_id">338623454879-h83mr0btppll7uspgbt5l81vprl9u66j.apps.googleusercontent.com</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_maps">MapsActivity</string>
+
+    <string name="facebook_app_id">1134583560975061</string>
+</resources>
